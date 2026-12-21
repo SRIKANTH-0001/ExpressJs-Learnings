@@ -1,0 +1,32 @@
+{
+  "name": "expressjs-learnings",
+  "version": "1.0.0",
+  "description": "This is to show that I'm learning ExpressJs",
+  "keywords": [
+    "ExpressJs",
+    "Middlewares",
+    "Routes",
+    "and",
+    "RestAPI's"
+  ],
+  "homepage": "https://github.com/SRIKANTH-0001/ExpressJs-Learnings#readme",
+  "bugs": {
+    "url": "https://github.com/SRIKANTH-0001/ExpressJs-Learnings/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SRIKANTH-0001/ExpressJs-Learnings.git"
+  },
+  "author": "SRIKANTH K",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
