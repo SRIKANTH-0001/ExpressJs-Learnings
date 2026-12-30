@@ -1,4 +1,4 @@
-//Types Of Middlewares in ExpressJs
+//I.Types Of Middlewares in ExpressJs
 
     /* 1.Application-level middleware: Binds to an instance of the app object.
     2.Router-level middleware: Binds to an instance of express.Router().
@@ -117,18 +117,51 @@
 
     //5.Third-Party Middlewares- one of the popular third-party middleware is "Morgan"(need to install - npm install morgan)
 
-        const morgan = require('morgan');
+        /* const morgan = require('morgan');
 
-        app.use(morgan('combined'));
+            app.use(morgan('combined'));
 
-        app.get('/',(req,res)=>{
-            res.send("Logging with the help of Morgan!");
-        })
-        
+            app.get('/',(req,res)=>{
+                res.send("Logging with the help of Morgan!");
+            })
+            
 
-        app.listen(3000,()=>{
-            console.log("The server is running at http://localhost:3000");
-        })
+            app.listen(3000,()=>{
+                console.log("The server is running at http://localhost:3000");
+            })
+        */
 
+
+//II. Custom Middlewares - It's a user-defined function in which each request passes through before reaching the route.
+                        // - Every Custom middleware accepts three parameters like, " req,res and next "
+
+                        /* where,
+                            - "next" is the function that passes the control to the next middleware. */
+
+        //1. Adding Logging req. Middleware to specific route("/protected")
+            
+                /*  function logRequests(req,res,next){
+                    console.log(`${req.method} request to ${req.url} at ${new Date().toLocaleTimeString()}`);
+                    next();
+                }
+
+                app.use(logRequests);
+
+                app.get('/',(req,res)=>{
+                    res.send("<h1>You are currently in Home Page..</h1>")
+                })
+
+                app.get('/about',(req,res)=>{
+                    res.send("<h1>This is About Page..</h1>");
+                })
+
+                app.get('/protected',logRequests,(req,res)=>{
+                    res.send("<h2>This is Protectd Page</h2>")
+                })
+
+                app.listen(4000,()=>{
+                    console.log("Server is running at http://localhost:4000");
+                })
+            */
 
 
