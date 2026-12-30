@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Doctor Details</h1>
+    <ul>
+      <% docDetails.forEach(doc => { %>
+        <li>
+          <strong><%= doc.docId %></strong> - <%= doc.docName %> (₹<%= doc.docSal %>)
+        </li>
+      <% }) %>
+    </ul>
+  </body>
+</html>
